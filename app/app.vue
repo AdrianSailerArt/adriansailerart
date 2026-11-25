@@ -35,6 +35,7 @@ useSeoMeta({
     <NuxtRouteAnnouncer />
     <NuxtLayout>
         <BlobMenu />
+        <ActionCursor />
 
         <!--  <Transition
             name="page"
