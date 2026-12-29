@@ -1,4 +1,5 @@
 <script setup lang="ts">
+import { ref } from 'vue';
 import Text from '~/atomics/text/Text.vue';
 import Sheet from '~/atomics/Sheet.vue';
 import Link from '~/atomics/link/Link.vue';
@@ -15,6 +16,18 @@ withDefaults(defineProps<{ title?: string }>(), {
 
 const formatRating = (value: number) => value.toLocaleString('de-DE', { maximumFractionDigits: 1 });
 const stars = (rating: number) => '★'.repeat(rating) + '☆'.repeat(5 - rating);
+
+/** Längere Texte werden auf sieben Zeilen gekürzt und lassen sich aufklappen */
+const LONG_TEXT_LENGTH = 400;
+const isLong = (text: string) => text.length > LONG_TEXT_LENGTH;
+
+const expandedAuthors = ref<Array<string>>([]);
+const isExpanded = (author: string) => expandedAuthors.value.includes(author);
+const toggleExpanded = (author: string) => {
+    expandedAuthors.value = isExpanded(author)
+        ? expandedAuthors.value.filter((name) => name !== author)
+        : [...expandedAuthors.value, author];
+};
 </script>
 
 <template>
@@ -35,8 +48,24 @@ const stars = (rating: number) => '★'.repeat(rating) + '☆'.repeat(5 - rating
                         <span class="sr-only">{{ item.rating }} von 5 Sternen</span>
                     </Text>
                     <blockquote class="m-0">
-                        <Text as="p">„{{ item.text }}“</Text>
+                        <Text
+                            as="p"
+                            class="whitespace-pre-line"
+                            :class="{ 'line-clamp-7': isLong(item.text) && !isExpanded(item.author) }"
+                        >„{{ item.text }}“</Text>
                     </blockquote>
+                    <button
+                        v-if="isLong(item.text)"
+                        type="button"
+                        class="relative z-10 self-start min-h-11 cursor-pointer underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary"
+                        :aria-expanded="isExpanded(item.author)"
+                        @click="toggleExpanded(item.author)"
+                    >
+                        <Text as="span" variant="bodySemibold" color="primary">
+                            {{ isExpanded(item.author) ? 'Weniger anzeigen' : 'Weiterlesen' }}
+                            <span class="sr-only">: Rezension von {{ item.author }}</span>
+                        </Text>
+                    </button>
                     <Text as="p" variant="caption" color="gray" class="mt-auto">
                         {{ item.author }} · Google · {{ item.year }}
                     </Text>

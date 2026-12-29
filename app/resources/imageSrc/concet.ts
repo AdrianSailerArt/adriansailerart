@@ -203,5 +203,23 @@ export const concertImages = <Array<MediumReference>>[
         title: 'VISON OF ANTLANTIS',
         alt: 'Sänger von Visions of Atlantis schwenkt eine Piratenflagge über dem Publikum',
         media: '/concert/VISON OF ANTLANTIS.jpg'
+    },
+    {
+        id: 39,
+        title: 'Brothers of Metal – Metalacker 2026-2',
+        alt: 'Schwarzweiß: Sängerin von Brothers of Metal mit Gesichtsbemalung und Schulterpanzer am Mikrofon auf dem Metalacker 2026',
+        media: '/concert/Brothers of Metal Metalacker 2026-2.jpg'
+    },
+    {
+        id: 40,
+        title: 'Brothers of Metal – Metalacker 2026',
+        alt: 'Brothers of Metal knien mit Gesichtsbemalung auf der Bühne vor dem Publikum des Metalacker 2026',
+        media: '/concert/Brothers of Metal Metalacker 2026.jpg'
+    },
+    {
+        id: 41,
+        title: 'Dominum',
+        alt: 'Schwarzweiß: Sänger von Dominum in langem Mantel mit Umhang am Mikrofon auf der Bühne',
+        media: '/concert/Dominum.jpg'
     }
 ];

@@ -48,5 +48,30 @@ export const promotionImages = <Array<MediumReference>>[
         title: 'Unantastbar Shooting Südtirol 2021',
         alt: 'Bandfoto Unantastbar: fünf Musiker auf einem Altstadtplatz in Südtirol vor einem mittelalterlichen Uhrturm',
         media: '/concert/promotion/Unantastbar Shooting Südtirol 2021.jpg'
+    },
+    {
+        id: 9,
+        title: 'The Privateer',
+        alt: 'Bandfotos The Privateer: sechs Einzelportraits im Piraten-Look vor dunklem Studiohintergrund, als Collage in zwei Reihen',
+        media: '/concert/promotion/The Privateer.jpg'
+    },
+    {
+        id: 10,
+        title: 'Mad Era',
+        alt: 'Bandfoto Mad Era: fünf Musiker auf einem Schachbrettboden in einem holzgetäfelten Saal, der vorderste breitet die Arme aus',
+        media: '/concert/promotion/Mad Era.jpg'
+    },
+    {
+        id: 11,
+        title: 'Unantastbar',
+        alt: 'Bandfoto Unantastbar: fünf Musiker auf einer alten Holztreppe zwischen Efeu und Blumen',
+        media: '/concert/promotion/Unantastbar.jpg',
+        objectPosition: 'top'
+    },
+    {
+        id: 12,
+        title: 'Vex Groovecore',
+        alt: 'Bandfoto Vex Groovecore: vier Musiker in schwarzen Hemden im Studio, umgeben von Verstärkern, Trommel, Scheinwerfer und roter E-Gitarre',
+        media: '/concert/promotion/Vex Groovecore.jpg'
     }
 ];

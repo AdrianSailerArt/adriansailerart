@@ -3,6 +3,8 @@ export type MediumReference = {
     alt?: string;
     title?: string;
     media: string;
+    /** Bildausschnitt in quadratischen Vorschauen (CSS object-position), Standard ist die Mitte */
+    objectPosition?: string;
 };  
 export type Plan = {
     name: string;

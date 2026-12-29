@@ -13,12 +13,18 @@ export type Testimonial = {
 
 export const googleRating = {
     average: 4.7,
-    count: 13,
+    count: 14,
     /** Stand der Zahlen oben */
-    checkedAt: 'November 2026'
+    checkedAt: 'Dezember 2026'
 };
 
 export const testimonials: Array<Testimonial> = [
+    {
+        author: 'ANORAK Management',
+        rating: 5,
+        year: '2026',
+        text: 'Adi ist für uns nicht nur ein professioneller Fotograf, sondern jemand, dem wir zu 100 % vertrauen. Wir feiern nicht nur seine Arbeit, sondern auch seine Persönlichkeit. Bei unserm Shooting für unsere Metalcore-Band ANORAK, hat einmal mehr bewiesen, wie viel Expertise, Leidenschaft und Professionalität in seiner Arbeit steckt.\n\nWir kennen Adi schon seit vielen Jahren und schätzen nicht nur sein fotografisches Auge, sondern auch seine Flexibilität, seine zuverlässige Kommunikation und seinen professionellen Umgang mit Daten, Bildbearbeitung und allem, was dazugehört. Man merkt einfach, dass er weiß, was er tut und einen extrem hohen Anspruch an seine eigene Arbeit hat.\n\nWas genauso viel wert ist: Die Shootings mit ihm machen einfach verdammt viel Spaß! Es gibt immer was zu lachen und die gemeinsame Zeit bleibt definitiv unvergesslich. Umso mehr freue ich mich darauf, wenn er hoffentlich auch unsere zukünftigen Konzerte fotografisch begleiten wird.\n\nWer außergewöhnliche, individuelle und vor allem High-End-Fotos möchte, ist bei Adi genau richtig. Absolute Empfehlung und verdiente 5 Sterne! 🤘\n\nAll the love\nANORAK'
+    },
     {
         author: 'Bernd W.',
         rating: 5,
