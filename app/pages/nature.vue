@@ -56,7 +56,7 @@ const regions: Array<Region> = [
         title: 'Island',
         text: 'Wasserfälle, Höhlen, schwarzer Sand und Berge unter grauem Himmel – Bilder von einer Reise im Jahr 2021.',
         images: islandImages,
-        layout: 'masonry'
+        layout: 'grid'
     },
     {
         tab: 'Lofoten',

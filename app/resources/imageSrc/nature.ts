@@ -78,6 +78,66 @@ export const islandImages = <Array<MediumReference>>[
         title: 'Island 2021',
         alt: 'Island: Flugzeugwrack auf schwarzem Sand im Gegenlicht der Sonne',
         media: '/nature/Island - Adrian Sailer Art 2021- Adrian Sailer.jpg'
+    },
+    {
+        id: 5,
+        title: 'Island',
+        alt: 'Island: Wasserfall schießt zwischen dunklen Felsen in einen Fluss, vorn rötliche Herbstpflanzen',
+        media: '/nature/Island Wasserfall Flussbecken.jpg'
+    },
+    {
+        id: 6,
+        title: 'Hraunfossar',
+        alt: 'Island: Die Wasserfälle Hraunfossar strömen aus einem Lavafeld in einen türkisen Fluss, umgeben von Herbstlaub',
+        media: '/nature/Island Hraunfossar.jpg'
+    },
+    {
+        id: 7,
+        title: 'Island',
+        alt: 'Island: Wasserfall fließt in Stufen zwischen moosbewachsenen Felsen zu Tal',
+        media: '/nature/Island Wasserfall Moos.jpg'
+    },
+    {
+        id: 8,
+        title: 'Island',
+        alt: 'Island: Blick von hinten durch einen Wasserfall auf herbstliche Hügel',
+        media: '/nature/Island Hinter dem Wasserfall.jpg'
+    },
+    {
+        id: 9,
+        title: 'Kirche in Hellnar',
+        alt: 'Island: weiße Wellblechkirche mit rotem Dach in Hellnar, dahinter ein kegelförmiger Berg',
+        media: '/nature/Island Kirche Hellnar.jpg'
+    },
+    {
+        id: 10,
+        title: 'Island',
+        alt: 'Island: mehrere Wasserfälle stürzen über eine Felswand in ein steiniges Bachbett',
+        media: '/nature/Island Wasserfall Kaskaden.jpg'
+    },
+    {
+        id: 11,
+        title: 'Island',
+        alt: 'Island: schmaler Wasserfall an einer Felswand, davor ein Bach und gelbe Herbstwiese',
+        media: '/nature/Island Wasserfall Herbstwiese.jpg'
+    },
+    {
+        id: 12,
+        title: 'Island',
+        alt: 'Island: weites Tal mit gewundenem Fluss zwischen verschneiten Bergen bei tief stehender Sonne',
+        media: '/nature/Island Tal.jpg'
+    },
+    {
+        id: 13,
+        title: 'Island',
+        alt: 'Island: durchscheinender Eisblock auf schwarzem Sandstrand vor der Brandung',
+        media: '/nature/Island Eis am schwarzen Strand.jpg'
+    },
+    {
+        id: 14,
+        title: 'Island',
+        alt: 'Island: Blick aus einer engen, moosbewachsenen Schlucht nach oben in den hellen Himmel',
+        media: '/nature/Island Schlucht.jpg'
     }
 ];
 
