@@ -63,7 +63,7 @@ const regions: Array<Region> = [
         title: 'Lofoten',
         text: 'Steile Berge, türkise Buchten, rote Fischerhütten und Schafe an der Küste – Norwegen im Jahr 2024.',
         images: lofotenImages,
-        layout: 'masonry'
+        layout: 'grid'
     },
     {
         tab: 'Kanada',

@@ -171,6 +171,54 @@ export const lofotenImages = <Array<MediumReference>>[
         title: 'Lofoten 2024',
         alt: 'Lofoten: Schafe auf einer Wiese an der Küste, im Hintergrund Meer und Berge',
         media: '/nature/Lofoten Norwegen 2024 - Adrian Sailer Art- Adrian Sailer-3.jpg'
+    },
+    {
+        id: 6,
+        title: 'Polarlicht auf den Lofoten',
+        alt: 'Lofoten: grünes Polarlicht über dunklen Bergen, rote und weiße Holzhäuser spiegeln sich im Wasser',
+        media: '/nature/Lofoten Polarlicht.jpg'
+    },
+    {
+        id: 7,
+        title: 'Lofoten',
+        alt: 'Lofoten: Wellen laufen auf einen Sandstrand, dahinter steile Berge im Abendlicht',
+        media: '/nature/Lofoten Strand.jpg'
+    },
+    {
+        id: 8,
+        title: 'Regenbogen über Reine',
+        alt: 'Lofoten: Regenbogen über dem Fischerdorf Reine, vorn Felsen am Hafen und ein Schiff am Anleger',
+        media: '/nature/Lofoten Reine Regenbogen.jpg'
+    },
+    {
+        id: 9,
+        title: 'Blick auf Svolvær',
+        alt: 'Lofoten: Blick von einem felsigen Gipfel auf die Stadt Svolvær und kleine Inseln im Meer',
+        media: '/nature/Lofoten Svolvaer.jpg'
+    },
+    {
+        id: 10,
+        title: 'Djevelporten',
+        alt: 'Lofoten: Felsblock Djevelporten klemmt zwischen zwei Felswänden, dahinter Wasser und Inseln',
+        media: '/nature/Lofoten Djevelporten.jpg'
+    },
+    {
+        id: 11,
+        title: 'Lofoten',
+        alt: 'Lofoten: Schaf im hohen Gras vor einem felsigen Hang',
+        media: '/nature/Lofoten Schaf.jpg'
+    },
+    {
+        id: 12,
+        title: 'Lofoten',
+        alt: 'Lofoten: Stück eines Regenbogens vor Bergen und Küste unter dramatischen Wolken',
+        media: '/nature/Lofoten Regenbogen Berge.jpg'
+    },
+    {
+        id: 13,
+        title: 'Lofoten',
+        alt: 'Lofoten: krumm gewachsene Birke auf einer herbstlichen Wiese über einem Fjord',
+        media: '/nature/Lofoten Birke.jpg'
     }
 ];
 
