@@ -1,3 +1,11 @@
+# Adrian Sailer
+
+Fotografie und eigene Programme, zum Beispiel [Guitar Coach](https://github.com/AdrianSailerArt/guitar-coach), eine kostenlose Mac-App zum Gitarrelernen.
+
+Website: [adriansailer.de](https://adriansailer.de) · Unterstützen: [Ko-fi](https://ko-fi.com/adriansailerart)
+
+---
+
 # Nuxt Minimal Starter
 
 Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
