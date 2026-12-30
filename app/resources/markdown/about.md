@@ -38,3 +38,7 @@ Neben der Fotografie entwickle ich eigene Programme. **Guitar Coach** ist eine k
 Für mich bedeutet Fotografie mehr als nur einen Moment einzufangen. Es geht darum, Erinnerungen zu schaffen, Emotionen sichtbar zu machen und Bilder entstehen zu lassen, die auch Jahre später noch dieselbe Geschichte erzählen.
 
 **Lass uns gemeinsam etwas Besonderes erschaffen.**
+
+## Support für meine fotografische Arbeit
+
+Dir gefallen meine Bilder? Dann kannst du meine fotografische Arbeit [auf Ko-fi unterstützen](https://ko-fi.com/adriansailerart). Danke!

@@ -88,9 +88,11 @@ Deine Daten werden gelöscht, sobald deine Anfrage abschließend bearbeitet ist 
 
 ---
 
-## 6. Links zu sozialen Netzwerken
+## 6. Links zu sozialen Netzwerken und Ko-fi
 
 Auf dieser Website befindet sich ein einfacher Link zu meinem Instagram-Profil. Es handelt sich nicht um ein eingebundenes Plugin: Beim Besuch dieser Website werden keine Daten an Instagram übertragen. Erst wenn du den Link anklickst, gelangst du auf die Seite von Instagram (Meta Platforms Ireland Ltd.), wo deren Datenschutzbestimmungen gelten.
+
+Auch zu meiner Seite auf Ko-fi, über die du meine Arbeit freiwillig unterstützen kannst, führt nur ein einfacher Link. Daten werden erst übertragen, wenn du ihn anklickst und damit die Seite von Ko-fi (Ko-Fi Labs Limited, Vereinigtes Königreich) aufrufst. Dort gelten die [Datenschutzbestimmungen von Ko-fi](https://more.ko-fi.com/privacy).
 
 ---
 

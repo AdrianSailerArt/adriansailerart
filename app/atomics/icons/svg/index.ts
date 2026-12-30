@@ -8,6 +8,7 @@ import ChevronLeft from './ChevronLeft.vue';
 import ChevronRight from './ChevronRight.vue';
 import ChevronUp from './ChevronUp.vue';
 import Close from './Close.vue';
+import Coffee from './Coffee.vue';
 import Exit from './Exit.vue';
 import Fullscreen from './Fullscreen.vue';
 import Loading from './Loading.vue';
@@ -26,6 +27,7 @@ export const icons = {
     Check,
     ChartUpTrend,
     Close,
+    Coffee,
     ArrowLeft,
     ArrowRight,
     Mail,

@@ -67,6 +67,18 @@ const serviceNavigation = navigationRoutes.filter(
                                 <span class="sr-only">(öffnet in neuem Tab)</span>
                             </a>
                         </li>
+                        <li>
+                            <a
+                                :href="contactInformation.kofi"
+                                class="footer-link inline-flex items-center gap-small"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                <Icon name="Coffee" color="inherit" size="small5" />
+                                Auf Ko-fi unterstützen
+                                <span class="sr-only">(öffnet in neuem Tab)</span>
+                            </a>
+                        </li>
                         <li v-for="item in footerNavigation" :key="item.path">
                             <NuxtLink :to="item.path" class="footer-link">
                                 {{ item.name }}
