@@ -1,51 +1,20 @@
-# Adrian Sailer
+# Hi, I'm Adrian Sailer
 
-Fotografie und eigene Programme, zum Beispiel [Guitar Coach](https://github.com/AdrianSailerArt/guitar-coach), eine kostenlose Mac-App zum Gitarrelernen.
+Photographer and software developer from the Black Forest, Germany, with a B.Sc. in media informatics. My studio is in Sexau, near Freiburg.
 
-Website: [adriansailer.de](https://adriansailer.de) · Unterstützen: [Ko-fi](https://ko-fi.com/adriansailerart)
+## Photography
 
----
+I've been photographing concerts, bands, people and weddings for more than ten years. I started out in the music scene, shooting for Tribe Online and later for Metal Hammer. One of my live photos is on the cover of Kissin' Dynamite's album "Generation Goodbye – Dynamite Nights".
 
-# Nuxt Minimal Starter
+Today I work in the studio and on location, mostly with artists, bands and portraits, using deliberate lighting, custom-built sets and a cinematic look. In my long-term project "Heimat" I document the nature, traditions and special places of Baden-Württemberg.
 
-Look at the [Nuxt documentation](https://nuxt.com/docs/getting-started/introduction) to learn more.
+## Software
 
-## Setup
+I also build my own software:
 
-Make sure to install dependencies:
+- [Guitar Coach](https://github.com/AdrianSailerArt/guitar-coach): a free Mac app for learning guitar, with a tuner, a course and a play mode. It listens through the microphone and recognizes the notes you play.
+- [adriansailer.de](https://github.com/AdrianSailerArt/adriansailerart): my photography website, built with Nuxt and TypeScript.
 
-```bash
+## Links
 
-# bun
-bun install
-```
-
-## Development Server
-
-Start the development server on `http://localhost:3000`:
-
-```bash
-
-# bun
-bun run dev
-```
-
-## Production
-
-Build the application for production:
-
-```bash
-
-# bun
-bun run build
-```
-
-Locally preview production build:
-
-```bash
-
-# bun
-bun run preview
-```
-
-Check out the [deployment documentation](https://nuxt.com/docs/getting-started/deployment) for more information.
+[Website](https://adriansailer.de) · [Support me on Ko-fi](https://ko-fi.com/adriansailerart)
