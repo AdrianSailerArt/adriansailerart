@@ -20,6 +20,12 @@ Durch mein Studium der Medieninformatik (B.Sc.) verbinde ich kreatives Arbeiten 
 
 In meinem Studio in Sexau entstehen Portraits, Bandshootings und kreative Konzepte mit speziell entwickelten Sets, vom Vintage-Look bis zu aufwendigen Regenshootings. Gleichzeitig bin ich jedes Jahr auf zahlreichen Konzerten und Festivals unterwegs und halte die Energie der Live-Musik dort fest, wo sie entsteht: mitten im Geschehen.
 
+## Eigene Software
+
+Neben der Fotografie entwickle ich eigene Programme. **Guitar Coach** ist eine kostenlose Mac-App zum Gitarrelernen, mit Stimmgerät, Kurs und Spielmodus. Sie hört über das Mikrofon zu und erkennt, welche Töne du spielst. Du findest sie mit Download und Quellcode [auf GitHub](https://github.com/AdrianSailerArt/guitar-coach/blob/main/README.de.md).
+
+<img src="/images/guitar-coach.webp" alt="Guitar Coach im Spielmodus: Die Noten laufen auf sechs Saiten nach links, darunter zeigt ein Griffbrett den nächsten Ton" width="1400" height="879" loading="lazy">
+
 ## Was ich fotografiere
 
 - [Hochzeiten](/wedding/): Reportagen in Freiburg, am Kaiserstuhl und im Schwarzwald, Pakete von 490 € bis 1.990 €

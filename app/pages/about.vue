@@ -48,7 +48,7 @@ useSeoMeta({
             class="w-full md:w-1/2 h-auto shrink-0 md:sticky md:top-20"
         />
 
-        <div class="md:w-1/2">
+        <div class="min-w-0 md:w-1/2">
             <MarkdownRenderer :markdown-content="md" class="m-medium" />
         </div>
     </div>
