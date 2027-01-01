@@ -9,6 +9,7 @@ export const ROUTES = {
     CONTACT: '/contact',
     NATURE: '/nature',
     PHOTO_SPOTS_FREIBURG: '/photo-spots/freiburg',
+    SOFTWARE_PROJECTS: '/software-projects',
     IMAGE_LICENSE: '/image-license',
     IMPRESSUM: '/impressum',
     DATA_SECURITY: '/datenschutz'
@@ -56,6 +57,11 @@ export const navigationRoutes: Array<NavigationRoute> = [
         name: 'Natur',
         icon: 'tree',
         path: ROUTES.NATURE
+    },
+    {
+        name: 'Software Projekte',
+        icon: 'code',
+        path: ROUTES.SOFTWARE_PROJECTS
     },
     {
         name: 'Kontakt',

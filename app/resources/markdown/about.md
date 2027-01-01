@@ -22,7 +22,7 @@ In meinem Studio in Sexau entstehen Portraits, Bandshootings und kreative Konzep
 
 ## Eigene Software
 
-Neben der Fotografie entwickle ich eigene Programme. **Guitar Coach** ist eine kostenlose Mac-App zum Gitarrelernen, mit Stimmgerät, Kurs und Spielmodus. Sie hört über das Mikrofon zu und erkennt, welche Töne du spielst. Du findest sie mit Download und Quellcode [auf GitHub](https://github.com/AdrianSailerArt/guitar-coach/blob/main/README.de.md).
+Hauptberuflich bin ich Softwareentwickler, und auch privat entstehen eigene Programme. Alle stelle ich dir bei meinen [Software Projekten](/software-projects/) vor. **Guitar Coach** ist eine kostenlose Mac-App zum Gitarrelernen, mit Stimmgerät, Kurs und Spielmodus. Sie hört über das Mikrofon zu und erkennt, welche Töne du spielst. Du findest sie mit Download und Quellcode [auf GitHub](https://github.com/AdrianSailerArt/guitar-coach/blob/main/README.de.md).
 
 <img src="/images/guitar-coach.webp" alt="Guitar Coach im Spielmodus: Die Noten laufen auf sechs Saiten nach links, darunter zeigt ein Griffbrett den nächsten Ton" width="1400" height="879" loading="lazy">
 

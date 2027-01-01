@@ -1,6 +1,18 @@
+<script setup lang="ts">
+type SheetProps = {
+    /** Ohne Schräglage, für hohe Karten, deren Ecken sonst über den Rand ragen */
+    straight?: boolean;
+};
+
+defineProps<SheetProps>();
+</script>
+
 <template>
     <div
-        class="sheet relative border border-black bg-gray30 rounded-none -rotate-1 transition-all duration-200"
+        :class="[
+            'sheet relative border border-black bg-gray30 rounded-none transition-all duration-200',
+            straight ? 'sheet-straight' : '-rotate-1'
+        ]"
     >
         <slot />
     </div>
@@ -34,6 +46,11 @@
 
 .sheet:nth-child(even):hover {
     transform: translateY(-6px) rotate(1deg);
+}
+
+.sheet.sheet-straight:nth-child(n),
+.sheet.sheet-straight:nth-child(n):hover {
+    transform: none;
 }
 
 .sheet:hover::after {

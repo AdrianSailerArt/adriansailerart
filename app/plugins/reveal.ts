@@ -1,6 +1,7 @@
 /**
  * v-reveal: blendet Elemente beim Scrollen sanft ein.
  * Optionaler Wert = Verzögerung in ms (z. B. v-reveal="120").
+ * v-reveal="false" schaltet es ab, etwa für sehr hohe Elemente, die sonst erst spät erscheinen.
  */
 export default defineNuxtPlugin((nuxtApp) => {
     let observer: IntersectionObserver | null = null;
@@ -36,9 +37,10 @@ export default defineNuxtPlugin((nuxtApp) => {
         return observer;
     };
 
-    nuxtApp.vueApp.directive<HTMLElement, number | undefined>('reveal', {
+    nuxtApp.vueApp.directive<HTMLElement, number | false | undefined>('reveal', {
         mounted(el, binding) {
             if (
+                binding.value === false ||
                 !('IntersectionObserver' in window) ||
                 window.matchMedia('(prefers-reduced-motion: reduce)').matches
             ) {

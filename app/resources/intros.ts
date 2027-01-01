@@ -37,3 +37,8 @@ export const bandIntro = [
     'Ich fotografiere Rock- und Metal-Bands seit über zehn Jahren, auf der Bühne und abseits davon. Für Promo-Shootings komme ich zu euch, egal wo in Deutschland, oder ihr kommt in mein Studio in Sexau bei Freiburg.',
     'Bei mir gibt es keine langweiligen Gruppenfotos vor einer Wand. Wir planen Location, Licht und Look gemeinsam, und ihr bekommt Bilder, die nach eurer Musik aussehen. Promo-Shootings gibt es ab 500 €, mit vollen Nutzungsrechten bei Namensnennung.'
 ];
+
+export const softwareProjectsIntro = [
+    'Hauptberuflich bin ich Softwareentwickler aus Sexau bei Freiburg. Studiert habe ich Medieninformatik (B.Sc.). Mein Schwerpunkt liegt stark auf Agentic Coding: Ich entwickle Software zusammen mit KI-Agenten, die Code schreiben und testen, während ich Richtung, Architektur und Qualität verantworte.',
+    'In meiner Freizeit baue ich am liebsten Dinge, die ich selbst brauche: für die Musik, fürs Reisen und für den Alltag. Hier siehst du, woran ich gerade arbeite.'
+];
